@@ -1,0 +1,11 @@
+responses = {"hi":"Hello there", "how are you":"i am Fine, what about you?", "bye":"Goodbye",
+             "who":"I am MeowGPT","fine":"great, so what can i do u for today"}
+while True:
+    user_input = input("Enter your Prompt: ").lower().strip()
+    response = responses.get(user_input)
+    if response:
+        print("You: ",user_input)
+        print('MeowGPT: ', response)
+    else:
+        print("i cant understand you")
+        break
